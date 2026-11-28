@@ -12,3 +12,6 @@ slowapi==0.1.9
 # Testes (pytest + TestClient do FastAPI, que depende do httpx)
 pytest==9.2.0
 httpx==0.28.1
+
+# Carregamento dos modelos preditivos
+joblib==1.4.2
