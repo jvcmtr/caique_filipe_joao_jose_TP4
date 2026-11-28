@@ -47,3 +47,9 @@ SWAGGER_UI_JS_URL = f"https://cdn.jsdelivr.net/npm/swagger-ui-dist@{SWAGGER_UI_V
 SWAGGER_UI_JS_SRI = "sha384-fUpRgC19yPykTqzdrUbdAg8NTiu16NEKf9U12J+IJWCg8/1mEI8f2+PEIz60Wyd+"
 SWAGGER_UI_CSS_URL = f"https://cdn.jsdelivr.net/npm/swagger-ui-dist@{SWAGGER_UI_VERSION}/swagger-ui.css"
 SWAGGER_UI_CSS_SRI = "sha384-z/AtSaOHGn5MJ5auAHXUypohywlIWLBZo1jeGmhdpVIbCnFhxAH92cwdV41oyINc"
+
+
+
+# --- Swagger UI (/docs) -------------------------------------------------------------------------------
+MODELS_DIR = Path(__file__).resolve().parent / "prediction_models"
+MODEL_NAME = "classificador_intencoes.v0.1"
