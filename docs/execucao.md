@@ -1,5 +1,7 @@
 # Execução
 
+> **LEMBRE-SE DE INICIALIZAR AS VARIAVEIS DE AMBIENTE em `/fastapi/.env` e `/tests/.env`. Arquivos `.env.example` podem ser encontrados nos diretorios para servir como base.**
+
 ## Banco de dados
 
 De dentro de `fastapi/`:

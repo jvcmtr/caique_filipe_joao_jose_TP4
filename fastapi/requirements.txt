@@ -16,3 +16,6 @@ httpx==0.28.1
 # Carregamento dos modelos preditivos
 scikit-learn==1.9.1
 joblib==1.4.2
+
+# Carregamento de variaveis de ambiente:
+python-dotenv==1.0.1
