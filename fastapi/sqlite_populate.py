@@ -19,6 +19,7 @@ from config import DATABASE_PATH
 SEED_USERS = (
     ("admin", "$2b$12$amXiNVuFpoj.05sIx9E.BeoPI.xU.osMtVU.1/NvfJRngJ5EreFMm", "admin"),
     ("analista", "$2b$12$R4xiCxmxZliY9LFV5kpVfOamNsI/sPe1dimuUi2.yO5J1E1oJXkly", "user"),
+    ("agent", "$2b$12$R4xiCxmxZliY9LFV5kpVfOamNsI/sPe1dimuUi2.yO5J1E1oJXkly", "user"),
 )
 
 # (username do dono, texto, intencao, confianca, horas atras). Dados de exemplo, nao saida de modelo.

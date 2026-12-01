@@ -21,6 +21,7 @@ ACCESS_TOKEN_EXPIRE_MINUTES = int(load_var("ACCESS_TOKEN_EXPIRE_MINUTES", "30"))
 
 API_TITLE = "Customer Support Intent API"
 API_VERSION = "0.1.0"
+API_URL = "http://127.0.0.1:8000" 
 
 
 # Banco SQLite criado por sqlite_database.py. DATABASE_PATH permite apontar para outro arquivo (ex.: testes).
@@ -69,3 +70,8 @@ SWAGGER_UI_CSS_SRI = "sha384-z/AtSaOHGn5MJ5auAHXUypohywlIWLBZo1jeGmhdpVIbCnFhxAH
 MODELS_DIR = Path(__file__).resolve().parent / load_var("PREDICTION_MODELS_FOLDER")
 MODEL_NAME = load_var("PREDICTION_MODEL_NAME")
 
+OPENAI_API_KEY = load_var("OPENAI_API_KEY", None)
+
+AGENT_MODEL = load_var("AGENT_MODEL",)
+AGENT_API_USERNAME = load_var("AGENT_API_USERNAME", "agent")
+AGENT_API_PASSWORD = "Analista@2025" # Mesma do analista
